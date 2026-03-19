@@ -1,0 +1,15 @@
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.GeneratedMSBuildEditorConfig.editorconfig
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.AssemblyInfoInputs.cache
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.AssemblyInfo.cs
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.csproj.CoreCompileInputs.cache
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.sourcelink.json
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\bin\Debug\net10.0\Wk1-In-Class.exe
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\bin\Debug\net10.0\Wk1-In-Class.deps.json
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\bin\Debug\net10.0\Wk1-In-Class.runtimeconfig.json
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\bin\Debug\net10.0\Wk1-In-Class.dll
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\bin\Debug\net10.0\Wk1-In-Class.pdb
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.dll
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\refint\Wk1-In-Class.dll
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.pdb
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\Wk1-In-Class.genruntimeconfig.cache
+D:\backup\gee\Projects\CsharpProjects\Wk1-In-Class\obj\Debug\net10.0\ref\Wk1-In-Class.dll
